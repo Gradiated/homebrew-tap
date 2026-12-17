@@ -2,28 +2,28 @@
 class Grad < Formula
   desc "CLI for grad: train, evaluate and ship small task-specific models"
   homepage "https://github.com/Gradiated/grad"
-  version "0.5.0"
+  version "0.5.1"
   license all_of: ["MIT", "BSD-3-Clause"]
 
   on_macos do
     on_arm do
-      url "https://github.com/Gradiated/grad/releases/download/v0.5.0/grad-aarch64-apple-darwin.tar.gz"
-      sha256 "1086e5a0aa719738c21b8ff08be5ec5f28fbca81b3833d21ff08f42e367b55bf"
+      url "https://github.com/Gradiated/grad/releases/download/v0.5.1/grad-aarch64-apple-darwin.tar.gz"
+      sha256 "4c9253b7e8abc6ce15c8234e9e27496d164c56cf24df802ed448907d46f9d0ad"
     end
     on_intel do
-      url "https://github.com/Gradiated/grad/releases/download/v0.5.0/grad-x86_64-apple-darwin.tar.gz"
-      sha256 "a71870af703eca50cda18d833448b0af7e29aa29323406f1932a7ba6a9067aaf"
+      url "https://github.com/Gradiated/grad/releases/download/v0.5.1/grad-x86_64-apple-darwin.tar.gz"
+      sha256 "12e5c151abcfdc85f8d952807d773e1cdb824baeb8003acf71ae43dda3fef889"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Gradiated/grad/releases/download/v0.5.0/grad-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "8e8be605c07b5e46e6feb30f244731c67c77adc8bec35ebee8e865aa614d0ce8"
+      url "https://github.com/Gradiated/grad/releases/download/v0.5.1/grad-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "b5c80f664dd4f722e01c196a1b0ce57af8d4fed6d5c1e64361083199603b9e02"
     end
     on_intel do
-      url "https://github.com/Gradiated/grad/releases/download/v0.5.0/grad-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "92b2a16e34e02c290ef42947a223c7241978a0ef7dc6eb90a8c67a359e113648"
+      url "https://github.com/Gradiated/grad/releases/download/v0.5.1/grad-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "5ac0217bf9666b20715f94f6658be1ec9a42a1a6be51e861b5f2cbcfd7d227c8"
     end
   end
 
