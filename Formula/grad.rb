@@ -2,33 +2,34 @@
 class Grad < Formula
   desc "CLI for grad: train, evaluate and ship small task-specific models"
   homepage "https://github.com/Gradiated/grad"
-  version "0.9.1"
+  version "0.10.0"
   license all_of: ["MIT", "BSD-3-Clause"]
 
   on_macos do
     on_arm do
-      url "https://github.com/Gradiated/grad/releases/download/v0.9.1/grad-aarch64-apple-darwin.tar.gz"
-      sha256 "6efb79ff8d98e74ebaf90b693c30ff68fe3afaa4034e8e308242eaac94ca5498"
+      url "https://github.com/Gradiated/grad/releases/download/v0.10.0/grad-aarch64-apple-darwin.tar.gz"
+      sha256 "7a7159f0c35a5bc4e7e1ff305d01734901cc22b375c66bd242708035108b7839"
     end
     on_intel do
-      url "https://github.com/Gradiated/grad/releases/download/v0.9.1/grad-x86_64-apple-darwin.tar.gz"
-      sha256 "9064a34d3f9f7818aac639754b934a8d955455722d8a560980e61f249bfd4aea"
+      url "https://github.com/Gradiated/grad/releases/download/v0.10.0/grad-x86_64-apple-darwin.tar.gz"
+      sha256 "3843c4528a010ee8925ff9db0d1df9f00f69237ff84d1c63ee10949f492b7cec"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Gradiated/grad/releases/download/v0.9.1/grad-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "2565c01c1ad24659d05967f703b221b1b00a277b27d179ef2c41f36c0d9fbb8d"
+      url "https://github.com/Gradiated/grad/releases/download/v0.10.0/grad-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "85dc3dff79fb302d1d24b2638fb3ed18b18d1149de30f254c433653f800b3a16"
     end
     on_intel do
-      url "https://github.com/Gradiated/grad/releases/download/v0.9.1/grad-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "281ed65063aaa844d1592907fb956df10eae184f8dd3ace4ebb77a7ca9630755"
+      url "https://github.com/Gradiated/grad/releases/download/v0.10.0/grad-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "9b39b80991632461b2ea94b016761f75938d5d7cd7296fb3b97cac79c6e55aeb"
     end
   end
 
   def install
     bin.install "grad", "grad-server"
+    bin.install "grad-mlx", "mlx.metallib" if File.exist?("grad-mlx")
     generate_completions_from_executable(bin/"grad", "completion")
   end
 
